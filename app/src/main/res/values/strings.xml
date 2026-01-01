@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ShaadbazarBD</string>
+    <string name="title_splash"><font color="#228B22">Biggest Natural</font> \nFood Hub</string>
+    <string name="subtitle_splash">Get personalized recommendations \nEnjoy fast,free shipping</string>
+    <string name="signin">Already have an account?<font color="228B22"> SignIn</font></string>
+
+</resources>
